@@ -1,0 +1,10 @@
+category: Video_Games
+
+data_dir: /content/drive/MyDrive/recsys-project/data
+out_dir: /content/drive/MyDrive/recsys-project/results
+
+k_values: [10, 50, 100]
+
+seed: 42
+
+version: "1.0"
